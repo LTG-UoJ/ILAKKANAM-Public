@@ -37,7 +37,7 @@ ABACUS_API_KEY=your_api_key_here
 
 ```text
 PUBLIC/
-|-- LICENSE
+|-- LICENSE.md
 |-- README.md
 |-- questions_for_model.json
 `-- notebooks/
@@ -53,9 +53,8 @@ PUBLIC/
 
 ## File Guide
 
-`LICENSE`  
-Creative Commons Attribution-
-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+`LICENSE.md`  
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
 
 `README.md`  
 Project overview, usage notes, and file descriptions.
