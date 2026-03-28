@@ -105,11 +105,14 @@ For the general workflow:
 1. `notebooks/RunAbacusAI.ipynb`
 2. `notebooks/Evaluation.ipynb`
 3. `notebooks/IncorrectAnswers.ipynb`
-4. `notebooks/VisualisationSpiderGraph.ipynb`
-5. `notebooks/DataStatistics.ipynb`
+4. `notebooks/DataStatistics.ipynb`
+5. `notebooks/VisualisationSpiderGraph.ipynb`
+
 
 For the linguistic-category workflow:
 
 1. `notebooks/RunAbacusAI-LinguisticCategoryTagging.ipynb`
 2. `notebooks/Evaluation-LinguisticCategory.ipynb`
 3. `notebooks/IncorrectAnswers-Linguistics.ipynb`
+4. `notebooks/DataStatistics.ipynb`
+5. `notebooks/VisualisationSpiderGraph.ipynb`
