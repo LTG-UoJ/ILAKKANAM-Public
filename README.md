@@ -1,6 +1,6 @@
 # ILAKKANAM Evaluation Workflow
 
-This repository contains a Tamil question dataset plus Jupyter notebooks for running AbacusAI-based model inference, evaluating the responses, inspecting incorrect answers, generating summary statistics, and producing visualizations.
+Large Language Models (LLMs) have shown strong generalization across tasks in high-resource languages; however, their linguistic competence in low-resource and morphologically rich languages such as Tamil remains largely unexplored. Existing multilingual benchmarks often rely on translated English datasets, failing to capture the linguistic and cultural nuances of the target language. To address this gap, we introduce \textit{ILAKKANAM}, the first Tamil-specific linguistic evaluation benchmark manually curated using 820 questions from Sri Lankan school-level Tamil subject examination papers. Each question is annotated by trained linguists under five linguistic categories and a factual knowledge category, spanning Grades 1–13 to ensure broad linguistic coverage. We evaluate both closed-source and open-source LLMs using a standardized evaluation framework.  Our results show that Gemini 2.5 achieves the highest overall performance, while open-source models lag behind, highlighting the gap in linguistic grounding. Category- and grade-wise analyses reveal that all models perform well on lower-grade questions but show a clear decline as linguistic complexity increases. Further, no strong correlation is observed between a model’s overall performance and its ability to identify linguistic categories, suggesting that performance may be driven by exposure rather than genuine understanding. The code and dataset used in this study are publicly available in our repository, where the dataset consists only of extracted examination questions to mitigate potential data leakage.
 
 ## What This Repository Does
 
@@ -54,7 +54,8 @@ PUBLIC/
 ## File Guide
 
 `LICENSE`  
-License file for the repository.
+Creative Commons Attribution-
+NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
 
 `README.md`  
 Project overview, usage notes, and file descriptions.
