@@ -1,4 +1,4 @@
-# Tamil Question Evaluation Workflow
+# ILAKKANAM Evaluation Workflow
 
 This repository contains a Tamil question dataset plus Jupyter notebooks for running AbacusAI-based model inference, evaluating the responses, inspecting incorrect answers, generating summary statistics, and producing visualizations.
 
