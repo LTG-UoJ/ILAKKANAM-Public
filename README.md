@@ -53,12 +53,6 @@ PUBLIC/
 
 ## File Guide
 
-`LICENSE.md`  
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
-
-`README.md`  
-Project overview, usage notes, and file descriptions.
-
 `questions_for_model.json`  
 Main input dataset containing Tamil questions, paper identifiers, and scores.
 
