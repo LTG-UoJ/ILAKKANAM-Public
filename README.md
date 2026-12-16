@@ -112,12 +112,17 @@ For the linguistic-category workflow:
 5. `notebooks/VisualisationSpiderGraph.ipynb`
 
 ## Citation
+
+Paper: [From Phonemes to Meaning: Evaluating Large Language Models on Tamil](https://arxiv.org/abs/2511.12387)
+
+```bibtex
 @misc{varsha2025phonemesmeaningevaluatinglarge,
-      title={From Phonemes to Meaning: Evaluating Large Language Models on Tamil}, 
+      title={From Phonemes to Meaning: Evaluating Large Language Models on Tamil},
       author={Jeyarajalingam Varsha and Menan Velayuthan and Sumirtha Karunakaran and Rasan Nivethiga and Kengatharaiyer Sarveswaran},
       year={2025},
       eprint={2511.12387},
       archivePrefix={arXiv},
       primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2511.12387}, 
+      url={https://arxiv.org/abs/2511.12387},
 }
+```
